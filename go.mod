@@ -1,8 +1,6 @@
 module github.com/awcullen/opcua
 
-go 1.22.0
-
-toolchain go1.22.6
+go 1.27.5
 
 require (
 	github.com/djherbis/buffer v1.2.0
@@ -11,7 +9,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gopcua/opcua v0.6.1
 	github.com/pkg/errors v0.9.1
-	golang.org/x/crypto v0.31.0
+	golang.org/x/crypto v0.62.0
 	gotest.tools v2.2.0+incompatible
 )
 
